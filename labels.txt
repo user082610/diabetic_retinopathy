@@ -1,0 +1,7 @@
+0 No DR signs
+1 Early Stage
+2 Moderate NPDR
+3 Severe NPDR
+4 Very Severe NPDR
+5 PDR
+6 Advanced PDR
